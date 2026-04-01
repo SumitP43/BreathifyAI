@@ -1,0 +1,5 @@
+com/example/uodp/model/Zone.class
+com/example/uodp/UodpBackendApplication.class
+com/example/uodp/config/CorsConfig.class
+com/example/uodp/service/ZoneService.class
+com/example/uodp/controller/ZoneController.class
