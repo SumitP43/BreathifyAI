@@ -12,7 +12,7 @@ import java.util.List;
 @Service
 public class ZoneService {
 
-    private static final String CSV_FILE_PATH_2024 = "/Users/bharatrathore/Desktop/expand/Bharat Data/padhai/B.Tech/sem 6/PBL 4 CSP390/hackathon-satellite-osi-monitor-master/public/dataset/Delhi_2024_OSI_Prediction.csv";
+    private static final String CSV_FILE_PATH_2024 = "public/dataset/Delhi_2024_OSI_Prediction.csv";
 
     public List<Zone> getAllZones() {
         return getZonesForYear(2024); // Default to 2024 prediction data
@@ -23,9 +23,9 @@ public class ZoneService {
         String csvFilePath;
         
         if (year == 2024) {
-            csvFilePath = "/Users/bharatrathore/Desktop/expand/Bharat Data/padhai/B.Tech/sem 6/PBL 4 CSP390/hackathon-satellite-osi-monitor-master/public/dataset/Delhi_2024_OSI_Prediction.csv";
+            csvFilePath = "public/dataset/Delhi_2024_OSI_Prediction.csv";
         } else {
-            csvFilePath = "/Users/bharatrathore/Desktop/expand/Bharat Data/padhai/B.Tech/sem 6/PBL 4 CSP390/hackathon-satellite-osi-monitor-master/public/dataset/Delhi_1km_Final_OSI_Professional_" + year + ".csv";
+            csvFilePath = "public/dataset/Delhi_1km_Final_OSI_Professional_" + year + ".csv";
         }
         
         try {
