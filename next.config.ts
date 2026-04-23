@@ -17,12 +17,7 @@ const nextConfig: NextConfig = {
     ],
     unoptimized: true,
   },
-  turbopack: {
-    rules: {
-      // Add any Turbopack-specific rules here if needed
-    },
-  },
-  webpack: (config, { isServer, dev }) => {
+    webpack: (config, { isServer, dev }) => {
     // Handle cesium module resolution
     config.resolve.alias = {
       ...config.resolve.alias,
