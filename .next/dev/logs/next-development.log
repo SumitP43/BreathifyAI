@@ -1,0 +1,55 @@
+[00:00:06.860] Server  LOG     ✓ Ready in 5.4s
+[00:00:29.502] Server  LOG     ○ Compiling / ...
+[00:00:40.629] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:42.943] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="/Desktop/P...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="dark">
+                          <head>
+                          <body
+                            className="inter_c15e96cb-module__0bjUvq__variable antialiased"
+                            style={{fontFamily:"Inter, san..."}}
+-                           data-new-gr-c-s-check-loaded="14.1284.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:00:42.943] Browser LOG     🔄 Fetching data from backend...
+[00:00:42.943] Browser LOG     📡 Response status: 200
+[00:00:43.929] Browser LOG     📊 Raw zones data: [{"aod":0.8,"areaRequired":125.5,"id":1,"latitude":28.6139,"longitude":77.209,"name":"Zone 1 - Critical Area","ndvi":0.3,"osi":850,"priority":"Urgent","temperature":35.2,"treesNeeded":2500},{"aod":0.6,"areaRequired":98.2,"id":2,"latitude":28.62,"longitude":77.215,"name":"Zone 2 - High Risk","ndvi":0.4,"osi":780,"priority":"High","temperature":33.8,"treesNeeded":1964},{"aod":0.4,"areaRequired":76.8,"id":3,"latitude":28.605,"longitude":77.195,"name":"Zone 3 - Moderate Risk","ndvi":0.5,"osi":720,"priority":"Medium","temperature":32.1,"treesNeeded":1536}]
+[00:00:43.929] Browser LOG     📊 Number of zones: 3
+[00:00:43.929] Browser LOG     🔄 Converting zones to GeoJSON... 3 zones
+[00:00:43.929] Browser LOG     📍 Processing zone 0: 1 OSI: 850
+[00:00:43.929] Browser LOG     📍 Processing zone 1: 2 OSI: 780
+[00:00:43.929] Browser LOG     📍 Processing zone 2: 3 OSI: 720
+[00:00:43.929] Browser LOG     ✅ GeoJSON conversion complete: 3 features
+[00:00:43.929] Browser LOG     🗺️ GeoJSON data: {"features":[{"geometry":{"coordinates":["[Array]"],"type":"Polygon"},"properties":{".geo":"{\"type\":\"Polygon\",\"coordinates\":[[[77.209,28.6139],[77.21900000000001,28.6139],[77.21900000000001,28.623900000000003],[77.209,28.623900000000003],[77.209,28.6139]]]}","AOD":0.8,"NDVI":0.3,"OSI":850,"Temp":35.2,"Year":2023,"system:index":1},"type":"Feature"},{"geometry":{"coordinates":["[Array]"],"type":"Polygon"},"properties":{".geo":"{\"type\":\"Polygon\",\"coordinates\":[[[77.209,28.623900000000003],[77.21900000000001,28.623900000000003],[77.21900000000001,28.633900000000004],[77.209,28.633900000000004],[77.209,28.623900000000003]]]}","AOD":0.6,"NDVI":0.4,"OSI":780,"Temp":33.8,"Year":2023,"system:index":2},"type":"Feature"},{"geometry":{"coordinates":["[Array]"],"type":"Polygon"},"properties":{".geo":"{\"type\":\"Polygon\",\"coordinates\":[[[77.209,28.6339],[77.21900000000001,28.6339],[77.21900000000001,28.643900000000002],[77.209,28.643900000000002],[77.209,28.6339]]]}","AOD":0.4,"NDVI":0.5,"OSI":720,"Temp":32.1,"Year":2023,"system:index":3},"type":"Feature"}],"type":"FeatureCollection"}
+[00:00:43.929] Browser LOG     🗺️ Number of features: 3
+[00:00:43.929] Browser LOG     📅 Yearly data loaded: ["2023","2024"]
+[00:00:43.929] Browser LOG     ✅ Data loading complete!
+[00:01:03.699] Server  LOG     ✓ Finished filesystem cache database compaction in 16.4s
